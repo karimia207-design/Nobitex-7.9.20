@@ -1,0 +1,1 @@
+PASS: launcher 7.9.20; mocked upstream limits: [31, 10, 6] ; 504/502/429 with Retry-After 124 and fallback 60, unknown source and private paths refused.

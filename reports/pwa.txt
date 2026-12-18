@@ -1,0 +1,2 @@
+Desktop: Chromium offline shell reload PASS. {"keys":["nobitex-v7920-shell-v1"],"urls":["/","/index.html","/mobile-index.html","/manifest.webmanifest","/icon.svg","/native-bridge.js","/nobitex-account.js","/vendor-lightweight-charts.js","/trading-session-core.js","/app.js","/pwa-register.js","/VERSION.txt"]}
+Uncaught errors: 0

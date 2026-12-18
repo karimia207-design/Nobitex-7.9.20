@@ -1,0 +1,2 @@
+Mobile: Chromium, mock Android bridge, synthetic visibility/clock, no live exchange: {"before":{"running":true,"status":"منتظر دادهٔ تازهٔ بازار؛ تلاش خودکار برای اتصال"},"after":{"running":true,"status":"منتظر دادهٔ تازهٔ بازار؛ تلاش خودکار برای اتصال"},"late":{"running":true,"status":"منتظر دادهٔ تازهٔ بازار؛ تلاش خودکار برای اتصال"},"stopped":null,"gets":3,"starts":1,"pressed":"false"}
+Uncaught errors: 0
